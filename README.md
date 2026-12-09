@@ -56,7 +56,8 @@ admin.site.register(User,UserAdmin)
 
 
 ## OUTPUT
-![Uploading Screenshot 2026-12-09 174200.png…]()
+<img width="1052" height="582" alt="Screenshot 2026-12-09 174200" src="https://github.com/user-attachments/assets/dcb4aa1a-c2b0-47d3-bcb7-b14e44cdae92" />
+
 
 
 
